@@ -1,0 +1,5 @@
+cruzcli-installer.exe
+out/
+bin/
+obj/
+.vs/

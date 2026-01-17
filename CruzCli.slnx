@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+  </Folder>
+  <Project Path="CruzCli/CruzCli.csproj" />
+  <Project Path="PluginSdkTooling/PluginSdkTooling.csproj" />
+</Solution>
